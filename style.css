@@ -1,0 +1,30 @@
+:root{--bg:#f7f8fa;--ink:#1d2a44;--muted:#5a6578;--line:#d9dee7;--accent:#2f6f8f;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#121826;--ink:#e8ecf4;--muted:#9aa6bb;--line:#2a3550;--accent:#7cc0de;--card:#1a2236}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif;line-height:1.2;margin:0}
+header{border-bottom:1px solid var(--line)}
+nav{max-width:760px;margin:0 auto;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+nav .brand{font-family:Palatino,Georgia,serif;font-weight:700;font-size:1.1rem}
+nav a{color:var(--muted);text-decoration:none;margin-left:20px;padding-bottom:3px}
+nav a:hover,nav a[aria-current]{color:var(--ink);border-bottom:2px solid var(--accent)}
+nav .brand{margin:0;color:var(--ink);border:0}
+main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+.intro h1{font-size:clamp(2rem,6vw,3rem);margin-bottom:12px}
+.intro p{color:var(--muted);max-width:60ch;margin:0 0 40px}
+.myth{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:6px;padding:20px 22px;margin-bottom:16px}
+.myth h2{font-size:1.4rem}
+.myth .where{color:var(--muted);font-size:.9rem;margin:2px 0 10px}
+.myth p{margin:0 0 8px}
+.myth .figures{font-size:.95rem;color:var(--muted);margin:0}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+tr:last-child td{border-bottom:0}
+h2.sec{font-size:1.5rem;margin:48px 0 12px}
+ul.themes{padding-left:20px}
+ul.themes li{margin-bottom:10px}
+a.btn{display:inline-block;margin-top:24px;color:var(--accent);font-weight:600}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+footer{border-top:1px solid var(--line);color:var(--muted);text-align:center;padding:24px 20px;font-size:.9rem}
